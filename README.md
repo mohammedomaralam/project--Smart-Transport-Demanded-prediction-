@@ -1,9 +1,5 @@
 # Smart Transport Demand Prediction
 
-## Live Website
-
-[Click here to open my website](https://smart-transport-uaot.onrender.com)
-
 # Smart Transport Demand Prediction — Flask app + Random Forest
 
 Cities: Durg, Bhilai, Raipur, Bilaspur, Rajnandgaon. Dataset: 12,000 records, 8 vehicle types. Target variable: `seats_booked`.
