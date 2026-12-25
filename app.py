@@ -99,6 +99,9 @@ def init_db():
     conn.close()
 
 
+init_db()  # create tables on Render too
+
+
 ADMIN_EMAIL = os.environ.get("SMART_TRANSPORT_ADMIN_EMAIL", "").strip().lower()
 
 
